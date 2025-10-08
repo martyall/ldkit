@@ -2,7 +2,7 @@ import { build, emptyDir } from "jsr:@deno/dnt@0.42.1/";
 
 await emptyDir("./npm");
 
-const exports = ["namespaces", "rdf", "sparql"];
+const exports = ["asynciterator", "namespaces", "rdf", "sparql"];
 const dntExports = exports.map((e) => ({
   name: `./${e}`,
   path: `./${e}.ts`,

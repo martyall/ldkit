@@ -12,10 +12,15 @@
  * @module
  */
 export {
+  BindingsFactory,
   DataFactory,
   DefaultGraph,
   fromRdf,
   N3,
+  QuadFactory,
   type RDF,
+  type RDFJSON,
+  ReadOnlyBindings,
+  TermFactory,
   toRdf,
 } from "./library/rdf.ts";
